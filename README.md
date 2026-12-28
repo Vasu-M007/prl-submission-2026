@@ -70,7 +70,13 @@ and in the folder READMEs also name files that exist only there.
 A longer version of this work was accepted as a poster at the workshop "Latent Visual Reasoning" at WACV 2027 and withdrawn
 by the authors before publication. It has not been published.
 
-## Use of an AI tool
+## Authors' work and use of an AI tool
 
-Claude Code (Anthropic), an AI coding assistant, wrote most of the code for the experiments, the analysis and the figures,
-ran the experiments on the authors' hardware, and drafted the entries of the test log. The paper describes this in Section 3.5.
+Vasu Mahajan, Saarthak Gupta, Vedant Krish Shanker and Arjun Kumar Tomar chose the research question, decided which studies
+to pursue or drop, and directed the work. They checked the code, the results and the references, compared the headline
+numbers with a separate count of the stored answers, and reviewed and edited the paper. They are responsible for every claim.
+The paper lists the contribution of each author.
+
+Under their direction, Claude Code (Anthropic), an AI coding assistant, was used to help plan the experiments, to write a
+significant part of the code for the experiments, the analysis and the figures, and to run the experiments on the authors'
+hardware. Section 3.5 of the paper, the declaration before its references, and the supplement describe the use of the tool.
